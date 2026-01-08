@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Govt. College Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="https://via.placeholder.com/60x60/004080/FFFFFF?text=G" alt="College Logo" class="logo">
+                <div class="college-name">
+                    <h1>Government College</h1>
+                    <p>Kabirhat, Noakhali</p>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        
+        <nav class="navbar" id="navbar">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About College</a></li>
+                <li class="nav-item"><a href="#notice" class="nav-link">Notice Board</a></li>
+                <li class="nav-item"><a href="#departments" class="nav-link">Departments</a></li>
+                <li class="nav-item"><a href="#teachers" class="nav-link">Teachers</a></li>
+                <li class="nav-item"><a href="#students" class="nav-link">Students Info</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <h2 class="section-title">Welcome to Government College</h2>
+                
+                <!-- Image Slider -->
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <img src="https://via.placeholder.com/1200x400/004080/FFFFFF?text=College+Building" alt="College Building">
+                            <div class="slide-text">Main Building</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://via.placeholder.com/1200x400/0066CC/FFFFFF?text=Campus+View" alt="Campus View">
+                            <div class="slide-text">Beautiful Campus</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://via.placeholder.com/1200x400/0080FF/FFFFFF?text=Library" alt="Library">
+                            <div class="slide-text">College Library</div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                </div>
+                
+                <!-- Breaking News Marquee -->
+                <div class="breaking-news">
+                    <div class="news-label">Breaking News:</div>
+                    <div class="news-marquee">
+                        <marquee behavior="scroll" direction="left" scrollamount="3">
+                            • Admission going on for 2023-24 session • College week will start from 15th November • Final exam routine published • Last date for tuition fee submission: 30th October
+                        </marquee>
+                    </div>
+                </div>
+                
+                <!-- Principal's Message -->
+                <div class="principal-message">
+                    <h3 class="section-subtitle">Principal's Message</h3>
+                    <div class="principal-content">
+                        <div class="principal-img">
+                            <img src="https://via.placeholder.com/200x250/004080/FFFFFF?text=Principal" alt="Principal">
+                        </div>
+                        <div class="principal-text">
+                            <h4>Dr. Mohammad Ali</h4>
+                            <p>Welcome to Government College, a premier educational institution committed to academic excellence and holistic development. Our college provides a nurturing environment where students can explore their potential and achieve their dreams.</p>
+                            <p>We focus on not only academic success but also character building and ethical values. Our experienced faculty members are dedicated to guiding students towards a bright future.</p>
+                            <p>I encourage all students to make the best use of the facilities and opportunities available at our college.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Important Links -->
+                <div class="important-links">
+                    <h3 class="section-subtitle">Important Links</h3>
+                    <div class="links-container">
+                        <a href="#" class="link-card">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Academic Calendar</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Online Admission</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Results</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-book"></i>
+                            <span>Digital Library</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>E-Learning</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About College Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Our College</h2>
+                
+                <div class="about-content">
+                    <div class="about-card">
+                        <h3><i class="fas fa-history"></i> Our History</h3>
+                        <p>Government College was established in 1970 with a vision to provide quality higher education in the region. Over the past five decades, the college has grown into one of the most reputed educational institutions in the area.</p>
+                        <p>Initially starting with only three departments, we now offer a wide range of programs in Arts, Science, and Commerce faculties. Our alumni have excelled in various fields both nationally and internationally.</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <h3><i class="fas fa-bullseye"></i> Vision & Mission</h3>
+                        <p><strong>Vision:</strong> To become a center of excellence in higher education and research, producing competent and ethical graduates who contribute to national development.</p>
+                        <p><strong>Mission:</strong> To provide accessible, affordable, and quality education through innovative teaching, research, and community engagement.</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <h3><i class="fas fa-chalkboard-teacher"></i> Academic Programs</h3>
+                        <p>The college offers Higher Secondary Certificate (HSC) programs in:</p>
+                        <ul>
+                            <li>Science (Physics, Chemistry, Biology, Mathematics)</li>
+                            <li>Business Studies (Accounting, Management, Finance)</li>
+                            <li>Humanities (Bangla, English, History, Sociology)</li>
+                        </ul>
+                        <p>We also offer degree (pass) courses in selected disciplines with plans to introduce honors programs in the near future.</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <h3><i class="fas fa-medal"></i> Achievements</h3>
+                        <p>• Best Government College Award 2020</p>
+                        <p>• 95% pass rate in HSC examination 2022</p>
+                        <p>• National Debate Competition Champions 2021</p>
+                        <p>• ISO 9001:2015 Certification for Quality Education</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Notice Board Section -->
+        <section id="notice" class="section">
+            <div class="container">
+                <h2 class="section-title">Notice Board</h2>
+                <div class="notice-container">
+                    <div class="notice-header">
+                        <h3>Latest Notices</h3>
+                        <div class="notice-count">Total Notices: <span id="noticeCount">0</span></div>
+                    </div>
+                    <div class="notice-list" id="noticeList">
+                        <!-- Notices will be loaded by JavaScript -->
+                    </div>
+                    <button class="btn" id="loadMoreNotices">Load More Notices</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Departments Section -->
+        <section id="departments" class="section">
+            <div class="container">
+                <h2 class="section-title">Departments</h2>
+                <div class="departments-container">
+                    <!-- Departments will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Teachers Section -->
+        <section id="teachers" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Teachers</h2>
+                <div class="teachers-container">
+                    <!-- Teachers will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Students Info Section -->
+        <section id="students" class="section">
+            <div class="container">
+                <h2 class="section-title">Students Information</h2>
+                
+                <div class="students-content">
+                    <div class="exam-routine">
+                        <h3><i class="fas fa-calendar-day"></i> Exam Routine</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Subject</th>
+                                    <th>Department</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>15 Nov 2023</td>
+                                    <td>10:00 AM - 1:00 PM</td>
+                                    <td>Physics</td>
+                                    <td>Science</td>
+                                </tr>
+                                <tr>
+                                    <td>16 Nov 2023</td>
+                                    <td>10:00 AM - 1:00 PM</td>
+                                    <td>Chemistry</td>
+                                    <td>Science</td>
+                                </tr>
+                                <tr>
+                                    <td>17 Nov 2023</td>
+                                    <td>10:00 AM - 1:00 PM</td>
+                                    <td>Higher Mathematics</td>
+                                    <td>Science</td>
+                                </tr>
+                                <tr>
+                                    <td>18 Nov 2023</td>
+                                    <td>10:00 AM - 1:00 PM</td>
+                                    <td>Accounting</td>
+                                    <td>Business Studies</td>
+                                </tr>
+                                <tr>
+                                    <td>19 Nov 2023</td>
+                                    <td>10:00 AM - 1:00 PM</td>
+                                    <td>Bangla</td>
+                                    <td>Humanities</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="result-info">
+                        <h3><i class="fas fa-chart-line"></i> Result Information</h3>
+                        <div class="result-cards">
+                            <div class="result-card">
+                                <h4>HSC Results 2022</h4>
+                                <p class="result-percentage">95.2%</p>
+                                <p>Pass Rate</p>
+                                <a href="#" class="btn-sm">View Details</a>
+                            </div>
+                            <div class="result-card">
+                                <h4>GPA-5 Achievers</h4>
+                                <p class="result-percentage">42</p>
+                                <p>Students</p>
+                                <a href="#" class="btn-sm">View List</a>
+                            </div>
+                            <div class="result-card">
+                                <h4>Board Position</h4>
+                                <p class="result-percentage">7th</p>
+                                <p>College Ranking</p>
+                                <a href="#" class="btn-sm">See Ranking</a>
+                            </div>
+                        </div>
+                        
+                        <div class="result-links">
+                            <h4>Important Links</h4>
+                            <ul>
+                                <li><a href="#"><i class="fas fa-external-link-alt"></i> Education Board Result Website</a></li>
+                                <li><a href="#"><i class="fas fa-external-link-alt"></i> College Result Archive</a></li>
+                                <li><a href="#"><i class="fas fa-external-link-alt"></i> Exam Guidelines</a></li>
+                                <li><a href="#"><i class="fas fa-external-link-alt"></i> Apply for Re-evaluation</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2 class="section-title">College Gallery</h2>
+                <div class="gallery-container">
+                    <!-- Gallery items will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Government College, Kabirhat<br>Noakhali, Bangladesh</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+880 1234-567890<br>+880 1234-567891</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@govcollege.edu.bd<br>principal@govcollege.edu.bd</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Office Hours</h4>
+                                <p>Sunday-Thursday: 9:00 AM - 5:00 PM<br>Friday & Saturday: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="map-container">
+                            <h4>Location Map</h4>
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <p>College Location Map</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Send Message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" required>
+                                <div class="error-message" id="nameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" required>
+                                <div class="error-message" id="subjectError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" rows="5" required></textarea>
+                                <div class="error-message" id="messageError"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn">Send Message</button>
+                            <div class="form-message" id="formMessage"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-col">
+                <h3>Government College</h3>
+                <p>A premier educational institution committed to academic excellence and holistic development of students since 1970.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About College</a></li>
+                    <li><a href="#notice">Notice Board</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#teachers">Teachers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Important Links</h3>
+                <ul>
+                    <li><a href="#">Ministry of Education</a></li>
+                    <li><a href="#">National University</a></li>
+                    <li><a href="#">Education Board</a></li>
+                    <li><a href="#">Government Portal</a></li>
+                    <li><a href="#">Scholarship Info</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Kabirhat, Noakhali, Bangladesh</p>
+                <p><i class="fas fa-phone-alt"></i> +880 1234-567890</p>
+                <p><i class="fas fa-envelope"></i> info@govcollege.edu.bd</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 Government College. All Rights Reserved.</p>
+            <p>Developed by College IT Department</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
